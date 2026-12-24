@@ -1,0 +1,16 @@
+cyfitter.h
+#define UART_1_rx__0__PORT 4u
+#define UART_1_rx__0__SHIFT 0u
+#define UART_1_tx__0__PORT 4u
+#define UART_1_tx__0__SHIFT 1u
+#define Pin_LED_B__0__PORT 1u
+#define Pin_LED_B__0__SHIFT 6u
+#define Pin_LED_G__0__PORT 0u
+#define Pin_LED_G__0__SHIFT 3u
+#define Pin_LED_R__0__PORT 0u
+#define Pin_LED_R__0__SHIFT 2u
+#define CYDEV_BCLK__SYSCLK__HZ 24000000U
+
+cyfitter_cfg.c / SCB
+CY_SET_REG32((void *)(CYREG_CLK_DIVIDER_A00), 0x80000010u);
+#define UART_1_UART_OVS_FACTOR            (12u)

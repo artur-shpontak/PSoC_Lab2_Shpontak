@@ -1,0 +1,9 @@
+Generated_Source/
+CortexM0/
+*.cyprj.*
+*.cywrk.*
+test1
+test2
+test3
+*.exe
+tests/lab*.c

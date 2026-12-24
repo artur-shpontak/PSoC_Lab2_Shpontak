@@ -1,0 +1,100 @@
+mul 6 7
+42
+> mul 0 5
+0
+> mul 4294967295 1
+4294967295
+> mul 65536 65536
+ERR overflow
+> mul 2 x
+ERR usage: mul <a> <b>
+> mul 10
+ERR usage: mul <a> <b>
+> mul 4294967296 1
+ERR usage: mul <a> <b>
+> ping
+pong
+> echo hello world a b c
+hello world a b c
+> led r on
+OK
+> blink g 500
+OK
+> led all off
+OK
+> blink g 5
+ERR usage: blink <r|g|b> <10..60000 ms|off>
+> stats
+rx bytes: 158
+ok: 8
+errors: 5
+overflow: 0
+> led r on                                       
+ERR line too long
+> mul -1 3
+ERR usage: mul <a> <b>
+> mul 3 4 5
+ERR usage: mul <a> <b>
+> mul 65535 65537
+4294967295
+> help
+  help - list commands
+  ping - reply pong
+  info - clock and build info
+  uptime - time since reset, ms
+  reboot - software reset
+  echo - <text>
+  led - <r|g|b|all> <on|off|toggle>
+  stats - show counters
+  blink - <r|g|b> <ms|off>
+  mul - <a> <b> - multiply two unsigned integers
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> ping
+pong
+> 10/10 ping replies (software input)
+info
+Lab_2 UART console
+SYSCLK: 24 MHz
+SysTick: 1 ms
+> uptime
+1000 ms
+> foo
+ERR unknown command, type help
+> echo hello world
+hello world
+> led x on
+ERR usage: led <r|g|b|all> <on|off|toggle>
+> led r
+ERR usage: led <r|g|b|all> <on|off|toggle>
+> led all on
+OK
+> led all toggle
+OK
+> blink g 500
+OK
+> blink g off
+OK
+> blink b 60001
+ERR usage: blink <r|g|b> <10..60000 ms|off>
+> blink b 10
+OK
+> led b off
+OK
+> PASS 2
